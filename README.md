@@ -1,4 +1,4 @@
-# The Bully Leader Election Algorithm
+b # The Bully Leader Election Algorithm
  
 ## 1. Objectives
 
